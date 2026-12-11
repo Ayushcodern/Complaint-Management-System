@@ -1,0 +1,7 @@
+# Block direct web access to internal PHP files and private data.
+<FilesMatch "^(config|config\.sample|db|auth)\.php$">
+    Require all denied
+</FilesMatch>
+<FilesMatch "\.(md|sql|log)$">
+    Require all denied
+</FilesMatch>

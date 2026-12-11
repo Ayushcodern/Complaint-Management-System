@@ -1,0 +1,9 @@
+# Photos are served through photo.php (which checks who is logged in).
+# Direct access to anything in this folder is blocked.
+<IfModule mod_authz_core.c>
+    Require all denied
+</IfModule>
+<IfModule !mod_authz_core.c>
+    Order allow,deny
+    Deny from all
+</IfModule>
