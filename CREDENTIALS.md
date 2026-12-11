@@ -12,7 +12,7 @@ Password for all accounts below: `Pass@123`
 ## Admin Accounts
 | Role | Email | Password | Scope |
 |---|---|---|---|
-| Super Admin (Ayush) | `ayushjainstudy@gmail.com` | `ayushjain12345@` | All complaints, assign, reports |
+|  | All complaints, assign, reports |
 | Super Admin | `superadmin@cms.local` | `Pass@123` | All complaints, assign, reports |
 | Water Admin | `water@cms.local` | `Pass@123` | Water complaints only |
 | Electricity Admin | `power@cms.local` | `Pass@123` | Electricity complaints only |
